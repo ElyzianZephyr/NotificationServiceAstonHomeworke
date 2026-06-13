@@ -1,4 +1,7 @@
 package org.notificationservice.dto;
 
-public class NotificationRequest {
+public record NotificationRequest(
+        String email,
+        String operation
+) {
 }
